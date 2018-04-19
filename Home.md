@@ -1,11 +1,11 @@
  <h1><i>PhagoSight</i>: an open-source MATLAB package for the analysis of neutrophils and macrophage migration </h1>
 <br />
 
-<img src="https://github.com/phagosight/phagosight/blob/master/figures/neutrophilActivated.jpg" width="300">
+<img src="https://github.com/phagosight/phagosight/blob/master/figures/neutrophilActivated.jpg" width="200">
 
-<img src="https://github.com/phagosight/phagosight/blob/master/figures/neutrophilUnactivated.jpg" width="300">
+<img src="https://github.com/phagosight/phagosight/blob/master/figures/neutrophilUnactivated.jpg" width="200">
 
-<img src="https://github.com/phagosight/phagosight/blob/master/figures/neutrophilsZebrafish3.gif" width="300">
+<img src="https://github.com/phagosight/phagosight/blob/master/figures/neutrophilsZebrafish3.gif" width="200">
 
 
 
@@ -43,9 +43,9 @@ The main publication describing PhagoSight has been published in <a href="http:/
 
 <br>
 
-<img src="https://github.com/phagosight/phagosight/blob/master/figures/Fig4color.jpg" width="400">
+<img src="https://github.com/phagosight/phagosight/blob/master/figures/Fig4color.jpg" width="300">
 
-<img src="https://github.com/phagosight/phagosight/blob/master/figures/Fig5color.jpg" width="400">
+<img src="https://github.com/phagosight/phagosight/blob/master/figures/Fig5color.jpg" width="300">
 
 
 
