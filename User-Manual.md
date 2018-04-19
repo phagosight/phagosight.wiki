@@ -1,4 +1,4 @@
-# Tracking Neutrophils with Matlab 1
+# Tracking Neutrophils with PhagoSight 1
 <introduction>
    <p>To track neutrophils, Matlab requires a series of functions and routines that in some cases call other functions or subfunctions.
 The  data input should be a directory where you should have a series of directories (one for each time frame) with tiff files,
