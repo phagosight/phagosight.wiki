@@ -189,7 +189,7 @@ plotTrackStats(handles,0,10);
 </pre>
 
 
-<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_0.jpg" alt="", width="600", height="300"> 
+<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_0.jpg" alt="" width="600" height="300"> 
 
 
 <pre class="codeinput">
@@ -198,7 +198,7 @@ plotTrackStats(handles,1,10);
 </pre>
 
 
-<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_1.jpg" alt="", width="600", height="300"> 
+<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_1.jpg" alt="" width="600" height="300"> 
 
 
 <pre class="codeinput">
@@ -207,7 +207,7 @@ plotTrackStats(handles,2,10);
 </pre>
 
 
-<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_2.jpg" alt="", width="600", height="300"> 
+<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_2.jpg" alt="" width="600" height="300"> 
 
 
 <pre class="codeinput">
@@ -216,7 +216,7 @@ plotTrackStats(handles,3,10);
 </pre>
 
 
-<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_3.jpg" alt="", width="600", height="300"> 
+<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_3.jpg" alt="" width="600" height="300"> 
 
 <pre class="codeinput">
 figure
@@ -224,7 +224,7 @@ plotTrackStats(handles,4,10);
 </pre>
 
 
-<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_4.jpg" alt="", width="600", height="300"> 
+<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_4.jpg" alt="" width="600" height="300"> 
 
 <br>
 <h2>Multiple track plots<a name="22"></a></h2>
@@ -237,35 +237,35 @@ plotTrackStats(handles,5);
 </pre>
 
 
-<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_5.jpg" alt="", width="600", height="300"> 
+<img  vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_5.jpg" alt="" width="600" height="300"> 
 <pre class="codeinput">
 figure
 plotTrackStats(handles,6);
 </pre>
 
 
-<img  vspace="6" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_6.jpg" alt="", width="600", height="300"> 
+<img  vspace="6" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_6.jpg" alt="" width="600" height="300"> 
 <pre class="codeinput">
 figure
 plotTrackStats(handles,7);
 </pre>
 
 
-<img  vspace="7" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_7.jpg" alt="", width="600", height="300"> 
+<img  vspace="7" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_7.jpg" alt="" width="600" height="300"> 
 <pre class="codeinput">
 figure
 plotTrackStats(handles,8);
 </pre>
 
 
-<img  vspace="8" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_8.jpg" alt="", width="600", height="300"> 
+<img  vspace="8" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_8.jpg" alt="" width="600" height="300"> 
 <pre class="codeinput">
 figure
 plotTrackStats(handles,9);
 </pre>
 
 
-<img  vspace="9" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_9.jpg" alt="", width="600", height="300"> 
+<img  vspace="9" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_9.jpg" alt="" width="600" height="300"> 
 
 <br>
 <h2>Number of Turns<a name="33"></a></h2>
@@ -284,7 +284,7 @@ plotTrackStats(handles,6,1);
 </pre>
 
 
-<img  vspace="6" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_1B.jpg" alt="", width="600", height="300"> 
+<img  vspace="6" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_1B.jpg" alt="" width="600" height="300"> 
 
 
 <pre class="codeinput">
@@ -293,7 +293,7 @@ plotTrackStats(handles,6);
 </pre>
 
 
-<img  vspace="6" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_6B.jpg" alt="", width="600", height="300"> 
+<img  vspace="6" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_6B.jpg" alt="" width="600" height="300"> 
 
 
 <br>
@@ -307,7 +307,7 @@ plotTrackStats(handles,10);
 </pre>
 
 
-<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_10.jpg" alt="", width="600", height="500"> 
+<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_10.jpg"  width="600" height="500"> 
 
 <pre class="codeinput">
 figure
@@ -315,7 +315,7 @@ plotTrackStats(handles,11);
 </pre>
 
 
-<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_11.jpg" alt="", width="600", height="500"> 
+<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_11.jpg" width="600" height="500"> 
 
 <pre class="codeinput">
 figure
@@ -323,7 +323,7 @@ plotTrackStats(handles,12);
 </pre>
 
 
-<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_12.jpg" alt="", width="600", height="500"> 
+<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_12.jpg" alt="" width="600" height="500"> 
 
 <pre class="codeinput">
 figure
@@ -331,8 +331,7 @@ plotTrackStats(handles,13);
 </pre>
 
 
-<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_13.jpg" alt="", width="600", height="500"> 
-
+<img vspace="5" hspace="5" src="https://github.com/phagosight/phagosight/blob/master/figures/trackingManual7_PTS_13.jpg" width="600" height="500"> 
 
 <br>
 <h2>Tracks as events<a name="24"></a></h2>
